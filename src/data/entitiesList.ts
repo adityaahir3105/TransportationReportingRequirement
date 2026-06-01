@@ -340,6 +340,8 @@ export const entitiesList: EntityDef[] = [
       "The daily allowance (650/600/700) is already paid from the 1st copy process — is that counted as part of the salary, or is salary a separate payment on top of allowance?",
       "What deductions typically happen? Just advance, or are there other common deductions?",
       "After the salary sheet is created, who gives the final approval before payment — the Manager, the Owner, or both?",
+      "IMPORTANT: When an operator takes an advance during the month, how is it recorded today? Is there a register or just a verbal note? Should the app have a separate screen to track advances given to operators?",
+      "Is salary paid via bank transfer (like allowance) or by a different method?",
     ],
   },
   {
@@ -370,6 +372,8 @@ export const entitiesList: EntityDef[] = [
       "Is the billing always 'internal' as the process says, or do you also send external bills in a different format?",
       "The Final Outputs lists: Party-wise Bill, Cargo-wise Report, Machine Utilization, Diesel Average, Daily/Monthly Statements — are all of these currently generated from Excel?",
       "The 2nd copy summary says: Parchi -> Register -> Excel Entry Daily -> Month End Hajri -> Verification -> Salary Sheet -> Internal Billing. Is this sequence always followed strictly, or can some steps happen in parallel?",
+      "IMPORTANT: After you send a bill to RKT or Shu Shipping, do they pay on time? Do you need to track how much each party owes you (outstanding balance) and when payments are received?",
+      "Of these 7 final outputs — Party-wise Bill, Cargo-wise Report, Machine Utilization, Diesel Average, Daily/Monthly Statements, Internal Billing, Driver Allowance — which 2-3 are the MOST important to have on day one of the app?",
     ],
   },
   {
